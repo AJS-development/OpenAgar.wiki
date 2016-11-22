@@ -1,6 +1,6 @@
 You have seen some plugins and think they are cool. Now, you want to make a plugin. This is the guide to making one.
 
-## What can plugin's do?
+## What can plugins do?
 Plugins effect how the game works. Plugins, can basically do anything. We especially though, made it easy to add game modes or commands through plugins. The OpenAgar plugin system is based off a secure version of FlexiPlugins, another module created by AJS, which, allows us to be very flexible with our plugins.
 
 ## Table of Contents
