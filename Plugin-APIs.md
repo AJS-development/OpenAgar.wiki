@@ -50,3 +50,7 @@ init: function (data,configs) {
 }
 }
 ```
+
+
+Fill in all the fields that is marked as "REQUIRED". They are crucial for your plugin.
+
