@@ -6,3 +6,10 @@ Plugins effect how the game works. Plugins, can basically do anything. We especi
 
 ## Table of Contents
 
+| Contents          |
+|:-----------------:|
+|1. Getting started |
+|2. Adding commands |
+|3. Adding gamemodes|
+|4. Events          |
+|5. Config files    |
