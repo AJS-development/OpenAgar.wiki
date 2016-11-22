@@ -122,4 +122,33 @@ log("Hello world")
 The str variable, is the string the person typed into the console, the main variable, is the the game object. And the log is the log function.
 
 
-####### Never ever use `console.log`. Always use the log function provided
+###### Never ever use `console.log`. Always use the log function provided
+
+
+You can get the arguments the person typed into the console using three ways. 
+  
+  1. The space-separated way
+``` 
+ str = str.split(" ")
+  ```
+
+
+  The first argument starts at index 1. So it would be str[1]
+  
+  2. The parsing way
+```
+  str = Util.argsParser(str)
+```
+
+  
+  This will parse the args using a specific syntax. So "commandname first:hello,secound:just,third:testing" --> Object{first:"hello",secound:"just",third:"testing"  }
+  
+  3. The hybird method
+  Want to use both? Then use the splitpoint argument for argsParser. Like so
+  
+
+```
+  var space = str.split(" ")
+  var parsed = Util.argsParser(str,2) // index in which to begin parsing. Default is 1
+  ```
+  
