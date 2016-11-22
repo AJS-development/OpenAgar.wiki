@@ -54,3 +54,21 @@ init: function (data,configs) {
 
 Fill in all the fields that is marked as "REQUIRED". They are crucial for your plugin.
 
+
+```
+module.exports = {
+// [General]
+name: "Test plugin", // Name of plugin REQUIRED
+author: "AJS Development", // author REQUIRED
+description: 'This is a test plugin!', // Desciprtion
+minVersion: '', // minimum version requirements (optional)
+version:  '1.0.0', // version REQUIRED
+addToHelp: false, // add to help
+ commands: false, // commands
+ configFile: false, //config file
+// [Functions]
+init: function (data,configs) {
+  // init, Used to do stuff such as overriding things
+}
+}
+```
