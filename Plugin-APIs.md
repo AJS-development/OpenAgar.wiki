@@ -13,7 +13,8 @@ Plugins effect how the game works. Plugins, can basically do anything. We especi
 |3. Adding gamemodes|
 |4. Events          |
 |5. Config files    |
-|6. Resources       |
+|6. Publishing      |
+|7. Resources       |
 
 
 ## Getting Started
