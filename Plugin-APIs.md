@@ -72,3 +72,5 @@ init: function (data,configs) {
 }
 }
 ```
+
+Then, head over to the next section!
