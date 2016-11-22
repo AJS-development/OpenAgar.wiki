@@ -17,5 +17,5 @@ Plugins effect how the game works. Plugins, can basically do anything. We especi
 
 
 ## Getting Started
-In order to create your first plugin, you must download OpenAgar and "register" it. Registration is free and will be available at the (forums)[http://forum.ogarul.io]. To develop plugins faster, in source/settings/pluginConfig.ini, set dev to 1. This allows any errors to be reported and most importantly, allow uncompiled plugins.
+In order to create your first plugin, you must download OpenAgar and "register" it. Registration is free and will be available at the [forums](http://forum.ogarul.io). To develop plugins faster, in source/settings/pluginConfig.ini, set dev to 1. This allows any errors to be reported and most importantly, allow uncompiled plugins.
 
