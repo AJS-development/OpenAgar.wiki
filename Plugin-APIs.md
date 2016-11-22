@@ -83,3 +83,43 @@ _Essential commands by Andrews54757_
 <img width="682" alt="screen shot 2016-11-21 at 9 40 44 pm" src="https://cloud.githubusercontent.com/assets/13282284/20508960/40b5d5d6-b033-11e6-80e7-b8cf7d8c17e6.png">
 
 
+In order to create your own commands, change the value of ``commands`` from false, to being an object with each command.
+
+
+_Lets add commands!_
+```
+module.exports = {
+// [General]
+name: "Test plugin", // Name of plugin REQUIRED
+author: "AJS Development", // author REQUIRED
+description: 'This is a test plugin!', // Desciprtion
+minVersion: '', // minimum version requirements (optional)
+version:  '1.0.0', // version REQUIRED
+addToHelp: false, // add to help
+ commands: {
+helloworld: require('./helloworld.js'),
+test: require('./test.js')
+}, // commands
+ configFile: false, //config file
+// [Functions]
+init: function (data,configs) {
+  // init, Used to do stuff such as overriding things
+}
+}
+```
+
+
+The code above adds two commands: ``helloworld`` and ``test``. But where is the code that makes the command work? Commands are stored in a separate file in the plugin. And they are accessible within the plugin by doing ``require('./file.js')``. In our case, the files are ``helloworld.js`` and ``test.js``. Helloworld's file (helloworld.js), would look something like this:
+
+
+```
+module.exports = function(str,main,log) {
+log("Hello world")
+}
+```
+
+
+The str variable, is the string the person typed into the console, the main variable, is the the game object. And the log is the log function.
+
+
+####### Never ever use `console.log`. Always use the log function provided
