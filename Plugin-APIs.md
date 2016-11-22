@@ -1,4 +1,3 @@
-# Plugin API's
 You have seen some plugins and think they are cool. Now, you want to make a plugin. This is the guide to making one.
 
 ## What can plugin's do?
@@ -74,3 +73,12 @@ init: function (data,configs) {
 ```
 
 Then, head over to the next section!
+
+## Adding Commands
+Adding commands is probably the most used plugin feature. So we have made it very easy to create your own commands.
+
+
+_Essential commands_
+<img width="682" alt="screen shot 2016-11-21 at 9 40 44 pm" src="https://cloud.githubusercontent.com/assets/13282284/20508960/40b5d5d6-b033-11e6-80e7-b8cf7d8c17e6.png">
+
+
