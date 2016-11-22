@@ -20,3 +20,33 @@ Plugins effect how the game works. Plugins, can basically do anything. We especi
 ## Getting Started
 In order to create your first plugin, you must download OpenAgar and "register" it. Registration is free and will be available at the [forums](http://forum.ogarul.io). To develop plugins faster, in source/settings/pluginConfig.ini, set dev to 1. This allows any errors to be reported and most importantly, allow uncompiled plugins.
 
+
+```
+// allowed: A comma separated list of plugins to allow if they dont pass the security test
+// dev: If 1, uncompiled (folder) plugins are allowed and errors will be thrown
+
+allowed="plugin"
+dev = 0
+```
+
+
+Next, you must download the template plugin folder. You can download the template [here](https://github.com/AJS-development/OAPlugins). Then, place that folder into source/plugins in OpenAgar. Open index.js inside the template plugin folder.
+
+
+```
+module.exports = {
+// [General]
+name: "", // Name of plugin REQUIRED
+author: "", // author REQUIRED
+description: '', // Desciprtion
+minVersion: '', // minimum version requirements (optional)
+version:  '', // version REQUIRED
+addToHelp: false, // add to help
+ commands: false, // commands
+ configFile: false, //config file
+// [Functions]
+init: function (data,configs) {
+  // init, Used to do stuff such as overriding things
+}
+}
+```
