@@ -144,6 +144,7 @@ You can get the arguments the person typed into the console using three ways.
   This will parse the args using a specific syntax. So "commandname first:hello,secound:just,third:testing" --> Object{first:"hello",secound:"just",third:"testing"  }
   
   3. The hybird method
+
   Want to use both? Then use the splitpoint argument for argsParser. Like so
   
 
