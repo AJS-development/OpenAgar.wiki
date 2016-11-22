@@ -152,4 +152,25 @@ You can get the arguments the person typed into the console using three ways.
   var space = str.split(" ")
   var parsed = Util.argsParser(str,2) // index in which to begin parsing. Default is 1
   ```
+
+
+If you want to learn more about commands, try figuring out this:
+
+```
+module.exports = function(str,main,log) { // name command
+    str = str.split(" ") // get the arguments
+var id = parseInt(str[1]) // id arg
+var name = str.slice(2).join(" ") // join all the args after the second one so names with spaces work
+if (isNaN(id) || !name) {
+    log("Please provide the player id and name") // Require those arguments
+    return
+}
+    var player = main.getPlayer(id) // get the player by his id
+    if (!player) return log("No player with that id was found") // no such player exists!
+   
+    log("Changed player " + player.gameData.name + " to " + name) // log
+         player.setName(name) // change the name
+}
+
+```
   
