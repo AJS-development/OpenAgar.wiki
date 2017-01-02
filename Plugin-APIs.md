@@ -236,3 +236,4 @@ Instead of using different arguments in a function, only one variable is used to
 ### Return values
 Returning false on most functions, will stop it's default action.
 
+### List of events
