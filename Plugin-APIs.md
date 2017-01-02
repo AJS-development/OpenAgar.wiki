@@ -195,5 +195,44 @@ Returning false on most functions, will stop it's default action.
 After you finished creating the gamemode, it is very easy to add it to your plugin. Just do this:
 
 ```
-gamemodes: [require('./yourgamemode.js'),...]
+gamemodes: [require('./yourgamemode.js')]
 ```
+
+# Events
+Events are one of the most important aspects of plugins. There is a variety of events. You use them by adding the eventname in your plugin.
+
+```
+module.exports = {
+// [General]
+name: "Example of events", // Name of plugin REQUIRED
+author: "Andrews54757", // author REQUIRED
+description: '', // Desciprtion
+minVersion: '', // minimum version requirements (optional)
+version:  '1.0.0', // version REQUIRED
+addToHelp: false, // add to help
+ commands: false, // commands
+ configFile: false, //config file
+// [Functions]
+init: function (data,configs) {
+  // init, Used to do stuff such as overriding things
+},
+// [Events]
+onPlayerSpawn(data) {
+var player = data.player
+}
+}
+```
+
+### The data object
+Instead of using different arguments in a function, only one variable is used to access all of them. This allows us to add more things we can put in, while keeping the api same. For example:
+
+```
+    onPlayerSpawn(data) { // Called when a player spawns
+    var player = data.player, // Player that joined.
+        main = data.main, // server object. Every data variable has it.
+        log = data.log // log function. Every data variable has it
+    }
+```
+### Return values
+Returning false on most functions, will stop it's default action.
+
