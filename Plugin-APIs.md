@@ -175,3 +175,16 @@ if (isNaN(id) || !name) {
 
 ```
   
+## Adding gamemodes
+A gamemode allows you to play the game differently. Creating a gamemode is easy. The gamemode system is designed just like Ogar's! Except, there are some differences
+
+### The data object
+Instead of using different arguments in a function, only one variable is used to access all of them. This allows us to add more things we can put in, while keeping the api same. For example:
+
+```
+    onPlayerInit(data) { // Called when a player joins a server
+    var player = data.player, // Player that joined.
+        main = data.main, // server object. Every data variable has it.
+        log = data.log // log function. Every data variable has it
+    }
+```
