@@ -188,3 +188,12 @@ Instead of using different arguments in a function, only one variable is used to
         log = data.log // log function. Every data variable has it
     }
 ```
+### Return values
+Returning false on most functions, will stop it's default action.
+
+### Including it in your plugin.
+After you finished creating the gamemode, it is very easy to add it to your plugin. Just do this:
+
+```
+gamemodes: [require('./yourgamemode.js'),...]
+```
