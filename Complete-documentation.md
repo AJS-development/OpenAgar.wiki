@@ -1,1 +1,1 @@
-The complete documentation is located at https://ajs-development.github.io/OpenAgar/Main.html
+The complete documentation is located at https://ajs-development.github.io/OpenAgar/
